@@ -104,9 +104,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .record-head div { display: flex; flex-direction: column; line-height: 1.4; }
 .record-head span { color: var(--muted); font-size: .9rem; }
 .record-head .avatar {
-  flex: none; display: grid; place-items: center;
-  width: 3.25rem; height: 3.25rem; border-radius: 50%;
-  background: var(--brand); color: var(--on-brand); font-weight: 700; font-size: 1rem;
+  flex: none; width: 6rem; height: 6rem; border-radius: 50%;
+  object-fit: cover; border: 3px solid var(--brand);
 }
 .record dl { margin: 0; padding: .5rem 1.25rem 1rem; }
 .record dl div { padding-block: .55rem; }
